@@ -218,7 +218,7 @@ MANIFEST = {
             "run": ["/bin/hidden-agenda"],
             "env": {
                 "COWORLD_LLM_ENABLED": "true",
-                "COWORLD_LLM_MODEL": "anthropic/claude-haiku-4.5",
+                "COWORLD_LLM_MODEL": "anthropic/claude-haiku-5.5",
             },
             "source_url":
                 "https://github.com/softmax-universe/cogame-hidden-agenda/tree/main",
@@ -257,7 +257,7 @@ MANIFEST = {
             "run": ["/bin/hidden-agenda-player"],
             "env": {
                 "COWORLD_LLM_ENABLED": "true",
-                "COWORLD_LLM_MODEL": "anthropic/claude-haiku-4.5",
+                "COWORLD_LLM_MODEL": "anthropic/claude-haiku-5.5",
             },
             "resources": {"requests": {"cpu": "100m", "memory": "64Mi"},
                           "limits": {"cpu": "1"}},
