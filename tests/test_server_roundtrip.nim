@@ -144,7 +144,7 @@ def run_scenario(name, llm_mode):
     if llm_mode != "missing_creds":
         mock_server, endpoint, calls = start_mock_llm(llm_mode)
         game_env["COWORLD_LLM_ENDPOINT"] = endpoint
-        game_env["COWORLD_LLM_MODEL"] = "anthropic/claude-haiku-4.5"
+        game_env["COWORLD_LLM_MODEL"] = "anthropic/claude-haiku-5.5"
 
     game_proc = subprocess.Popen(
         [game_bin],
